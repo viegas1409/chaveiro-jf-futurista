@@ -10,7 +10,7 @@ Landing page para um serviço de chaveiro automotivo, residencial e comercial, c
 
 **Feito com:** HTML, CSS e JavaScript puro.
 
-Para ver, baixe o projeto e abra o `index.html` no navegador.
+**[Ver o site no ar](https://chaveiro-jf-futurista.vercel.app)**
 
 ---
 
